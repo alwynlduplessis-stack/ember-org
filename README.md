@@ -10,5 +10,3 @@ A backdrop theme for the Claude Code desktop app: an amber-lit organisation char
 ```
 
 The theme applies at the start of each session once the plugin is enabled. Turn the plugin off to go back to your previous theme.
-
-This repository is private, so the machine you install on needs git access to GitHub as `alwynlduplessis-stack` (for example `gh auth login`).
