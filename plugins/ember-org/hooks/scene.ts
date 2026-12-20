@@ -254,8 +254,8 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
       <path d="M40 250 L200 140 L360 250"/>
       <path d="M40 330 L200 220 L360 330"/>
     </g>
-    <!-- the third brother, the line less kept on record -->
-    <g clip-path="url(#k-shield)" fill="none" stroke="${PINK}" stroke-width="28" stroke-dasharray="30 12" opacity="0.28">
+    <!-- the third brother, in silver -->
+    <g clip-path="url(#k-shield)" fill="none" stroke="${PINK}" stroke-width="28" opacity="0.4">
       <path d="M40 410 L200 300 L360 410"/>
     </g>
     <path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z" fill="none" stroke="${CYAN}" stroke-width="5" opacity="0.6"/>
