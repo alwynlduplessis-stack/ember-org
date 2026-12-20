@@ -253,6 +253,9 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
     <g clip-path="url(#k-shield)" fill="none" stroke="${CYAN}" stroke-width="28" stroke-linejoin="miter" opacity="0.55">
       <path d="M40 250 L200 140 L360 250"/>
       <path d="M40 330 L200 220 L360 330"/>
+    </g>
+    <!-- the third brother, the line less kept on record -->
+    <g clip-path="url(#k-shield)" fill="none" stroke="${PINK}" stroke-width="28" stroke-dasharray="30 12" opacity="0.28">
       <path d="M40 410 L200 300 L360 410"/>
     </g>
     <path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z" fill="none" stroke="${CYAN}" stroke-width="5" opacity="0.6"/>
@@ -262,6 +265,27 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
       <path d="M160 64 V106 M160 64 H172 C192 64 197 76 197 85 C197 94 192 106 172 106 H160"/>
       <path d="M212 64 V106 M212 64 H227 C239 64 242 72 242 77 C242 82 239 90 227 90 H212"/>
     </g>
+    <!-- protea for South Africa -->
+    <g clip-path="url(#k-shield)">
+      <path d="M200 428 Q186.3 411.6 168.2 411.1 Q178.8 425.8 200 428 Z M200 428 Q192.7 407.9 175.9 401.2 Q180.8 418.6 200 428 Z M200 428 Q198.8 402.5 184.2 386.9 Q183.9 408.3 200 428 Z M200 428 Q208.0 403.8 200.0 384.0 Q192.0 403.8 200 428 Z M200 428 Q216.1 408.3 215.8 386.9 Q201.2 402.5 200 428 Z M200 428 Q219.2 418.6 224.1 401.2 Q207.3 407.9 200 428 Z M200 428 Q221.2 425.8 231.8 411.1 Q213.7 411.6 200 428 Z" fill="${VIOLET}" fill-opacity="0.35" stroke="${PINK}" stroke-width="1.6" stroke-opacity="0.75"/>
+      <path d="M186 400 C190 386 210 386 214 400 C210 408 190 408 186 400 Z" fill="${CYAN}" opacity="0.6"/>
+    </g>
+    <!-- fleur-de-lis for French roots -->
+    <g fill="${CYAN}" opacity="0.75">
+      <path d="M200 -44 C186 -24 186 -2 200 14 C214 -2 214 -24 200 -44 Z"/>
+      <path d="M195 10 C178 13 164 0 169 -15 C173 -26 187 -22 185 -11 C183 -3 189 5 195 10 Z"/>
+      <path d="M205 10 C222 13 236 0 231 -15 C227 -26 213 -22 215 -11 C217 -3 211 5 205 10 Z"/>
+      <rect x="182" y="12" width="36" height="6" rx="2"/>
+      <path d="M193 18 L200 32 L207 18 Z"/>
+    </g>
+    <!-- ribbon for the voyage to the Cape -->
+    <path d="M60 468 H340 L326 488 L340 508 H60 L74 488 Z" fill="#160707" stroke="${CYAN}" stroke-width="2" opacity="0.85"/>
+    <path d="M60 468 L74 488 L60 508 M340 468 L326 488 L340 508" fill="none" stroke="${VIOLET}" stroke-width="1.5" opacity="0.7"/>
+    <g fill="none" stroke="${PINK}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+      <path d="M170 482 L174 477 V499 M196 479 C190 476 185 481 185 490 C185 496 188 499 191 499 C195 499 197 496 197 492 C197 488 194 485 191 485 C188 485 185 487 185 490"/>
+      <circle cx="209" cy="482" r="4.6"/><circle cx="209" cy="493.5" r="5.6"/><circle cx="227" cy="482" r="4.6"/><circle cx="227" cy="493.5" r="5.6"/>
+    </g>
+    <path d="M132 488 L138 482 L144 488 L138 494 Z M256 488 L262 482 L268 488 L262 494 Z" fill="${CYAN}" opacity="0.8"/>
     <g fill="none" stroke="${CYAN}" stroke-linecap="round" opacity="0.45">
       <path d="M30 120 C-20 130 -60 160 -90 200" stroke-width="5"/>
       <path d="M30 160 C-10 170 -40 195 -65 230" stroke-width="3.5"/>
