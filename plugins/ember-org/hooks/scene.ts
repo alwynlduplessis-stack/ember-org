@@ -178,6 +178,8 @@ const STYLE = `
   @keyframes bar { from { transform: scaleY(1); } to { transform: scaleY(0.55); } }
   .streaks { animation: streaks 22s linear infinite; }
   @keyframes streaks { from { transform: translateX(260px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } to { transform: translateX(-260px); opacity: 0; } }
+  .crest { opacity: 0.6; animation: crest 10s ease-in-out infinite; }
+  @keyframes crest { 0%, 100% { opacity: 0.5; } 50% { opacity: 0.68; } }
   .drift { animation: drift 40s ease-in-out infinite alternate; }
   @keyframes drift { from { transform: translateX(0px); } to { transform: translateX(-40px); } }
 `
@@ -240,6 +242,36 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
   <ellipse cx="1250" cy="230" rx="520" ry="300" fill="url(#k-neb-a)"/>
   <ellipse cx="260" cy="820" rx="480" ry="260" fill="url(#k-neb-b)"/>
 </g>
+<!-- crest behind everything -->
+<svg x="0" y="0" width="100%" height="100%" viewBox="-330 -170 1060 820" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <clipPath id="k-shield"><path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z"/></clipPath>
+  </defs>
+  <g class="crest">
+    <path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z" fill="${VIOLET}" opacity="0.35" filter="url(#k-smoke)"/>
+    <path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z" fill="url(#k-weave)" opacity="0.9"/>
+    <g clip-path="url(#k-shield)" fill="none" stroke="${CYAN}" stroke-width="28" stroke-linejoin="miter" opacity="0.55">
+      <path d="M40 250 L200 140 L360 250"/>
+      <path d="M40 330 L200 220 L360 330"/>
+      <path d="M40 410 L200 300 L360 410"/>
+    </g>
+    <path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z" fill="none" stroke="${CYAN}" stroke-width="5" opacity="0.6"/>
+    <path d="M56 56 H344 V230 C344 330 272 392 200 430 C128 392 56 330 56 230 Z" fill="none" stroke="${PINK}" stroke-width="1.5" opacity="0.45"/>
+    <line x1="56" y1="118" x2="344" y2="118" stroke="${PINK}" stroke-width="1.5" opacity="0.45"/>
+    <g fill="none" stroke="${PINK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+      <path d="M160 64 V106 M160 64 H172 C192 64 197 76 197 85 C197 94 192 106 172 106 H160"/>
+      <path d="M212 64 V106 M212 64 H227 C239 64 242 72 242 77 C242 82 239 90 227 90 H212"/>
+    </g>
+    <g fill="none" stroke="${CYAN}" stroke-linecap="round" opacity="0.45">
+      <path d="M30 120 C-20 130 -60 160 -90 200" stroke-width="5"/>
+      <path d="M30 160 C-10 170 -40 195 -65 230" stroke-width="3.5"/>
+      <path d="M30 200 C0 210 -20 228 -40 255" stroke-width="2.5"/>
+      <path d="M370 120 C420 130 460 160 490 200" stroke-width="5"/>
+      <path d="M370 160 C410 170 440 195 465 230" stroke-width="3.5"/>
+      <path d="M370 200 C400 210 420 228 440 255" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>
 <!-- smoke rising from the root -->
 <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 600 1000" preserveAspectRatio="xMaxYMid meet"><g transform="translate(0 150)">
   <g filter="url(#k-smoke)" fill="none" stroke-linecap="round">
