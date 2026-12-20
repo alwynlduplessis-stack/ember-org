@@ -1,10 +1,10 @@
-// Ember Org: an organogram in amber light on matte black, with smoke and a waveform. The tree is pinned to the right edge,
+// Rosso Org: an organogram in racing red on carbon fibre, with heat haze, speed streaks and a rev-counter waveform. The tree is pinned to the right edge,
 // clear of the words in the middle and the message box at the foot.
 
-const CYAN = '#ff9a3c'
-const VIOLET = '#ff6a1a'
-const PINK = '#ffc46b'
-const MINT = '#ffb347'
+const CYAN = '#ff2a2a'
+const VIOLET = '#c40000'
+const PINK = '#d9d9de'
+const MINT = '#ff2a2a'
 
 // Deterministic random, so the scene is the same every load.
 let seed = 7
@@ -21,7 +21,7 @@ const stars = Array.from({ length: 70 }, (_, i) => {
   const r = rand() < 0.88 ? 0.6 + rand() * 0.8 : 1.4 + rand() * 0.8
   const cls = i % 3 === 0 ? ' class="tw"' : ''
   const delay = i % 3 === 0 ? ` style="animation-delay:-${r1(rand() * 9)}s"` : ''
-  return `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="#ffcf9a" opacity="${r1(0.25 + rand() * 0.6)}"${cls}${delay}/>`
+  return `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="#ffd6d6" opacity="${r1(0.25 + rand() * 0.6)}"${cls}${delay}/>`
 }).join('')
 
 // A faint constellation network on the left, to balance the tree.
@@ -60,7 +60,7 @@ const card = ({ x, y, w, h, tone, chevron, delay = 0, big }: Card): string => {
     `<circle cx="${left + av + 12}" cy="${y}" r="${av}" fill="none" stroke="${tone}" stroke-width="1.5"/>` +
     `<circle cx="${left + av + 12}" cy="${y - av * 0.25}" r="${av * 0.34}" fill="${tone}" opacity="0.85"/>` +
     `<path d="M${left + 12 + av * 0.4} ${y + av * 0.7} Q${left + av + 12} ${y + av * 0.05} ${left + av * 1.6 + 12} ${y + av * 0.7}" fill="none" stroke="${tone}" stroke-width="1.4" opacity="0.85"/>` +
-    `<rect x="${left + av * 2 + 22}" y="${y - (big ? 10 : 7)}" width="${w * (big ? 0.42 : 0.38)}" height="${big ? 6 : 4.5}" rx="3" fill="#f3e9dc" opacity="0.85"/>` +
+    `<rect x="${left + av * 2 + 22}" y="${y - (big ? 10 : 7)}" width="${w * (big ? 0.42 : 0.38)}" height="${big ? 6 : 4.5}" rx="3" fill="#f4f4f6" opacity="0.9"/>` +
     `<rect x="${left + av * 2 + 22}" y="${y + (big ? 3 : 2)}" width="${w * 0.26}" height="${big ? 4.5 : 3.5}" rx="2" fill="${tone}" opacity="0.6"/>` +
     chev +
     `</g>`
@@ -74,12 +74,12 @@ const dropdown = (x: number, top: number, w: number, tone: string, delay: number
     .map(
       i =>
         `<circle cx="${left + 16}" cy="${top + 20 + i * 26}" r="3" fill="${tone}" opacity="0.8"/>` +
-        `<rect x="${left + 28}" y="${top + 18 + i * 26}" width="${w * (0.5 - i * 0.08)}" height="4" rx="2" fill="#e9dccd" opacity="0.7"/>`,
+        `<rect x="${left + 28}" y="${top + 18 + i * 26}" width="${w * (0.5 - i * 0.08)}" height="4" rx="2" fill="#dcdce2" opacity="0.7"/>`,
     )
     .join('')
   return (
     `<g class="dd" style="animation-delay:-${delay}s">` +
-    `<rect x="${left}" y="${top}" width="${w}" height="88" rx="10" fill="#0e0c0b" fill-opacity="0.94" stroke="${tone}" stroke-opacity="0.55" stroke-width="1"/>` +
+    `<rect x="${left}" y="${top}" width="${w}" height="88" rx="10" fill="#0d0d0f" fill-opacity="0.94" stroke="${tone}" stroke-opacity="0.55" stroke-width="1"/>` +
     `<rect class="sel" style="animation-delay:-${delay}s" x="${left + 6}" y="${top + 8}" width="${w - 12}" height="24" rx="6" fill="${tone}" fill-opacity="0.14" stroke="${tone}" stroke-opacity="0.4"/>` +
     rows +
     `</g>`
@@ -176,6 +176,8 @@ const STYLE = `
   @keyframes wisp { from { transform: translate(0px, 0px) skewX(0deg); } to { transform: translate(-30px, -18px) skewX(-6deg); } }
   .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: bar 5s ease-in-out infinite alternate; }
   @keyframes bar { from { transform: scaleY(1); } to { transform: scaleY(0.55); } }
+  .streaks { animation: streaks 22s linear infinite; }
+  @keyframes streaks { from { transform: translateX(260px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } to { transform: translateX(-260px); opacity: 0; } }
   .drift { animation: drift 40s ease-in-out infinite alternate; }
   @keyframes drift { from { transform: translateX(0px); } to { transform: translateX(-40px); } }
 `
@@ -184,25 +186,42 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
 <style>${STYLE}</style>
 <defs>
   <radialGradient id="k-sky" cx="70%" cy="25%" r="90%">
-    <stop offset="0" stop-color="#1c1510"/>
-    <stop offset="0.45" stop-color="#0b0a09"/>
-    <stop offset="1" stop-color="#030303"/>
+    <stop offset="0" stop-color="#2a0606"/>
+    <stop offset="0.45" stop-color="#0c0a0b"/>
+    <stop offset="1" stop-color="#030304"/>
   </radialGradient>
   <radialGradient id="k-neb-a" cx="50%" cy="50%" r="50%">
     <stop offset="0" stop-color="${VIOLET}" stop-opacity="0.22"/>
     <stop offset="1" stop-color="${VIOLET}" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="k-neb-b" cx="50%" cy="50%" r="50%">
-    <stop offset="0" stop-color="#3a3632" stop-opacity="0.5"/>
+    <stop offset="0" stop-color="#3a3a40" stop-opacity="0.45"/>
     <stop offset="1" stop-color="${CYAN}" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="k-card" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#1a1613"/>
-    <stop offset="1" stop-color="#0b0a09"/>
+    <stop offset="0" stop-color="#1a1a1d"/>
+    <stop offset="1" stop-color="#0b0b0d"/>
   </linearGradient>
   <linearGradient id="k-floor" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="${CYAN}" stop-opacity="0"/>
     <stop offset="1" stop-color="${CYAN}" stop-opacity="0.08"/>
+  </linearGradient>
+  <pattern id="k-weave" width="16" height="16" patternUnits="userSpaceOnUse">
+    <rect width="16" height="16" fill="#0a0a0c"/>
+    <rect x="0" y="0" width="8" height="8" fill="#141417"/>
+    <rect x="8" y="8" width="8" height="8" fill="#141417"/>
+    <rect x="0" y="0" width="8" height="2" fill="#1c1c20"/>
+    <rect x="8" y="8" width="2" height="8" fill="#1c1c20"/>
+  </pattern>
+  <linearGradient id="k-streak" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="${CYAN}" stop-opacity="0"/>
+    <stop offset="0.7" stop-color="${CYAN}" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="k-vignette" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#030304" stop-opacity="0.2"/>
+    <stop offset="0.55" stop-color="#030304" stop-opacity="0.75"/>
+    <stop offset="1" stop-color="#030304" stop-opacity="0.35"/>
   </linearGradient>
   <filter id="k-smoke" x="-50%" y="-50%" width="200%" height="200%">
     <feGaussianBlur stdDeviation="9"/>
@@ -211,7 +230,11 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
     <feGaussianBlur stdDeviation="3.5"/>
   </filter>
 </defs>
-<rect width="1600" height="1000" fill="url(#k-sky)"/>
+<rect width="1600" height="1000" fill="url(#k-weave)"/>
+<rect width="1600" height="1000" fill="url(#k-sky)" opacity="0.82"/>
+<rect width="1600" height="1000" fill="url(#k-vignette)"/>
+<!-- speed streaks -->
+<g class="streaks">${Array.from({ length: 9 }, (_, i) => `<rect x="${r1(80 + rand() * 900)}" y="${r1(60 + i * 100 + rand() * 40)}" width="${r1(160 + rand() * 260)}" height="${i % 3 === 0 ? 2 : 1}" rx="1" fill="url(#k-streak)" opacity="${r1(0.2 + rand() * 0.3)}"/>`).join('')}</g>
 <!-- nebulae -->
 <g class="drift">
   <ellipse cx="1250" cy="230" rx="520" ry="300" fill="url(#k-neb-a)"/>
@@ -228,8 +251,8 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
 </g></svg>
 <!-- waveform along the foot -->
 <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 1600 1000" preserveAspectRatio="xMaxYMax meet">
-  <g fill="#f3e9dc">${Array.from({ length: 64 }, (_, i) => { const h = 6 + Math.abs(Math.sin(i * 0.37) * Math.cos(i * 0.11)) * 46 + (i > 50 ? (i - 50) * 1.4 : 0); return `<rect class="bar" style="animation-delay:-${r1((i * 0.23) % 5)}s" x="${1020 + i * 8.5}" y="${975 - h}" width="2.6" height="${r1(h)}" opacity="0.8"/>` }).join('')}</g>
-  <line x1="1010" y1="975.5" x2="1570" y2="975.5" stroke="#f3e9dc" stroke-opacity="0.35" stroke-width="1"/>
+  <g>${Array.from({ length: 64 }, (_, i) => { const h = 6 + Math.abs(Math.sin(i * 0.37) * Math.cos(i * 0.11)) * 46 + (i > 50 ? (i - 50) * 1.4 : 0); return `<rect class="bar" style="animation-delay:-${r1((i * 0.23) % 5)}s" x="${1020 + i * 8.5}" y="${975 - h}" width="2.6" height="${r1(h)}" fill="${i > 46 ? CYAN : '#f4f4f6'}" opacity="0.85"/>` }).join('')}</g>
+  <line x1="1010" y1="975.5" x2="1570" y2="975.5" stroke="#f4f4f6" stroke-opacity="0.3" stroke-width="1"/>
 </svg>
 <!-- stars -->
 <g>${stars}</g>
