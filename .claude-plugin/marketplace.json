@@ -1,0 +1,7 @@
+{
+  "name": "ember-org",
+  "owner": { "name": "alwynlduplessis-stack" },
+  "plugins": [
+    { "name": "ember-org", "source": "./plugins/ember-org", "description": "An amber-lit organogram backdrop theme for the Claude desktop app." }
+  ]
+}
