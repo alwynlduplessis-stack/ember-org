@@ -243,12 +243,18 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
   <ellipse cx="260" cy="820" rx="480" ry="260" fill="url(#k-neb-b)"/>
 </g>
 <!-- crest behind everything -->
-<svg x="0" y="0" width="100%" height="100%" viewBox="-330 -170 1060 820" preserveAspectRatio="xMidYMid meet">
+<svg x="0" y="0" width="100%" height="100%" viewBox="-440 -230 1280 960" preserveAspectRatio="xMidYMid meet">
   <defs>
     <clipPath id="k-shield"><path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z"/></clipPath>
   </defs>
   <g class="crest">
     <path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z" fill="${VIOLET}" opacity="0.35" filter="url(#k-smoke)"/>
+    <!-- mantling -->
+    <g fill="${VIOLET}" fill-opacity="0.32" stroke="${CYAN}" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+      <path d="M196 30 C130 4 66 8 22 44 C-4 66 -16 100 -6 132 C4 112 18 106 30 114 C12 88 22 62 50 50 C38 78 54 90 70 80 C62 56 80 36 112 30 C104 50 118 62 132 54 C130 38 150 28 196 34 Z"/>
+      <path d="M204 30 C270 4 334 8 378 44 C404 66 416 100 406 132 C396 112 382 106 370 114 C388 88 378 62 350 50 C362 78 346 90 330 80 C338 56 320 36 288 30 C296 50 282 62 268 54 C270 38 250 28 204 34 Z"/>
+    </g>
+
     <path d="M40 40 H360 V230 C360 340 280 410 200 450 C120 410 40 340 40 230 Z" fill="url(#k-weave)" opacity="0.9"/>
     <g clip-path="url(#k-shield)" fill="none" stroke="${CYAN}" stroke-width="28" stroke-linejoin="miter" opacity="0.55">
       <path d="M40 250 L200 140 L360 250"/>
@@ -270,6 +276,11 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
       <path d="M200 428 Q186.3 411.6 168.2 411.1 Q178.8 425.8 200 428 Z M200 428 Q192.7 407.9 175.9 401.2 Q180.8 418.6 200 428 Z M200 428 Q198.8 402.5 184.2 386.9 Q183.9 408.3 200 428 Z M200 428 Q208.0 403.8 200.0 384.0 Q192.0 403.8 200 428 Z M200 428 Q216.1 408.3 215.8 386.9 Q201.2 402.5 200 428 Z M200 428 Q219.2 418.6 224.1 401.2 Q207.3 407.9 200 428 Z M200 428 Q221.2 425.8 231.8 411.1 Q213.7 411.6 200 428 Z" fill="${VIOLET}" fill-opacity="0.35" stroke="${PINK}" stroke-width="1.6" stroke-opacity="0.75"/>
       <path d="M186 400 C190 386 210 386 214 400 C210 408 190 408 186 400 Z" fill="${CYAN}" opacity="0.6"/>
     </g>
+    <!-- name scroll -->
+    <path d="M40 -120 H360 L344 -96 L360 -72 H40 L56 -96 Z" fill="#160707" stroke="${CYAN}" stroke-width="2" opacity="0.9"/>
+    <path d="M40 -120 L56 -96 L40 -72 M360 -120 L344 -96 L360 -72" fill="none" stroke="${VIOLET}" stroke-width="1.5" opacity="0.7"/>
+    <path d="M122.5 -107 V-85 M122.5 -107 H126.5 C136.5 -107 136.5 -85 126.5 -85 H122.5 M140.5 -107 V-92 C140.5 -84 151.5 -84 151.5 -92 V-107 M171.5 -85 V-107 H177.5 C183.5 -107 183.5 -96.0 177.5 -96.0 H171.5 M189.5 -107 V-85 H199.5 M215.5 -107 H205.5 V-85 H215.5 M205.5 -96.0 H212.5 M232.5 -104 C229.5 -108 221.5 -107 221.5 -102 C221.5 -96.0 232.5 -96.0 232.5 -90 C232.5 -84 223.5 -84 220.5 -88 M250.5 -104 C247.5 -108 239.5 -107 239.5 -102 C239.5 -96.0 250.5 -96.0 250.5 -90 C250.5 -84 241.5 -84 238.5 -88 M258.5 -107 V-85 M277.5 -104 C274.5 -108 266.5 -107 266.5 -102 C266.5 -96.0 277.5 -96.0 277.5 -90 C277.5 -84 268.5 -84 265.5 -88" fill="none" stroke="${PINK}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    <path d="M76 -96 L82 -102 L88 -96 L82 -90 Z M312 -96 L318 -102 L324 -96 L318 -90 Z" fill="${CYAN}" opacity="0.8"/>
     <!-- fleur-de-lis for French roots -->
     <g fill="${CYAN}" opacity="0.75">
       <path d="M200 -44 C186 -24 186 -2 200 14 C214 -2 214 -24 200 -44 Z"/>
@@ -286,13 +297,42 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
       <circle cx="252" cy="482" r="4.6"/><circle cx="252" cy="493.5" r="5.6"/><circle cx="269" cy="482" r="4.6"/><circle cx="269" cy="493.5" r="5.6"/>
     </g>
     <path d="M90 488 L96 482 L102 488 L96 494 Z M194 488 L200 483 L206 488 L200 493 Z M298 488 L304 482 L310 488 L304 494 Z" fill="${CYAN}" opacity="0.8"/>
-    <g fill="none" stroke="${CYAN}" stroke-linecap="round" opacity="0.45">
-      <path d="M30 120 C-20 130 -60 160 -90 200" stroke-width="5"/>
-      <path d="M30 160 C-10 170 -40 195 -65 230" stroke-width="3.5"/>
-      <path d="M30 200 C0 210 -20 228 -40 255" stroke-width="2.5"/>
-      <path d="M370 120 C420 130 460 160 490 200" stroke-width="5"/>
-      <path d="M370 160 C410 170 440 195 465 230" stroke-width="3.5"/>
-      <path d="M370 200 C400 210 420 228 440 255" stroke-width="2.5"/>
+    <!-- lion supporters -->
+    <g transform="translate(-112 118)">
+      <g stroke="${CYAN}" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M70 200 C38 212 28 248 44 270 C58 290 48 314 30 306" fill="none" stroke-width="3"/>
+        <path d="M30 306 C20 300 18 290 26 284 C24 294 32 298 36 296 C34 304 30 306 30 306 Z" fill="${VIOLET}" stroke-width="2"/>
+        <path d="M76 190 C64 220 62 246 72 268 C78 282 70 300 60 318 L58 330 H86 L88 318 C96 300 98 280 94 262 C90 244 92 222 96 206 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M100 210 C114 236 122 260 116 286 C114 300 112 314 114 330 H140 L136 318 C140 300 142 280 138 258 C132 236 122 220 114 206 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M74 74 C64 110 60 150 66 186 C70 210 82 228 100 226 C116 224 120 206 114 186 C108 160 112 120 106 92 C104 80 96 70 86 68 Z" fill="url(#k-weave)" stroke-width="3"/>
+        <path d="M100 86 C116 78 130 70 144 60 C150 56 156 62 150 68 C140 80 124 92 108 102 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M106 118 C122 116 136 112 148 106 C154 104 158 112 152 116 C138 124 124 128 110 134 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M150 60 l7 -5 M152 64 l8 -1 M151 68 l6 4 M152 107 l8 -3 M154 112 l8 1 M152 116 l6 5" stroke="${PINK}" stroke-width="1.8"/>
+        <path d="M63.8 56.3 Q53.5 56.8 42.0 46.2 Q52.1 46.6 62.1 43.0 Q52.6 39.1 52.3 27.1 Q59.3 30.7 66.4 30.4 Q59.5 22.7 60.6 7.1 Q68.2 15.9 75.7 20.8 Q72.9 10.9 82.0 3.1 Q85.1 11.7 88.3 16.2 Q90.0 6.1 102.9 -2.8 Q102.2 9.4 101.6 17.6 Q107.5 9.1 119.3 11.5 Q116.1 20.0 112.9 24.5 Q122.0 19.5 136.9 24.1 Q128.6 31.9 120.2 35.7 Q130.5 35.2 136.0 45.8 Q128.9 49.4 121.9 49.0 Q131.4 52.9 137.1 67.5 Q127.4 66.6 117.6 61.6 Q124.5 69.3 119.6 80.3 Q113.9 77.7 108.3 71.2 Q111.1 81.1 103.4 94.7 Q99.5 87.2 95.7 75.8 Q94.0 85.9 82.4 88.9 Q82.4 83.7 82.4 74.4 Q76.5 82.9 61.0 85.2 Q66.0 78.4 71.1 67.5 Q62.0 72.5 52.4 65.3 Q58.1 62.8 63.8 56.3 Z" fill="${VIOLET}" fill-opacity="0.6" stroke-width="2"/>
+        <path d="M80 30 C92 18 112 22 118 36 L130 44 C132 50 126 56 118 56 C112 64 98 66 88 58 C80 50 76 38 80 30 Z" fill="#0d0d0f" stroke="${PINK}" stroke-width="2"/>
+        <path d="M118 50 C114 52 110 52 106 50" fill="none" stroke="${PINK}" stroke-width="1.6"/>
+        <path d="M100 33 C104 30 110 31 112 34" fill="none" stroke="${PINK}" stroke-width="1.6"/>
+        <circle cx="106" cy="38" r="2.4" fill="${CYAN}" stroke="none"/>
+        <rect x="46" y="330" width="104" height="5" rx="2" fill="${CYAN}" stroke="none" opacity="0.7"/>
+      </g>
+    </g>
+    <g transform="translate(512 118) scale(-1 1)">
+      <g stroke="${CYAN}" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M70 200 C38 212 28 248 44 270 C58 290 48 314 30 306" fill="none" stroke-width="3"/>
+        <path d="M30 306 C20 300 18 290 26 284 C24 294 32 298 36 296 C34 304 30 306 30 306 Z" fill="${VIOLET}" stroke-width="2"/>
+        <path d="M76 190 C64 220 62 246 72 268 C78 282 70 300 60 318 L58 330 H86 L88 318 C96 300 98 280 94 262 C90 244 92 222 96 206 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M100 210 C114 236 122 260 116 286 C114 300 112 314 114 330 H140 L136 318 C140 300 142 280 138 258 C132 236 122 220 114 206 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M74 74 C64 110 60 150 66 186 C70 210 82 228 100 226 C116 224 120 206 114 186 C108 160 112 120 106 92 C104 80 96 70 86 68 Z" fill="url(#k-weave)" stroke-width="3"/>
+        <path d="M100 86 C116 78 130 70 144 60 C150 56 156 62 150 68 C140 80 124 92 108 102 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M106 118 C122 116 136 112 148 106 C154 104 158 112 152 116 C138 124 124 128 110 134 Z" fill="url(#k-weave)" stroke-width="2.5"/>
+        <path d="M150 60 l7 -5 M152 64 l8 -1 M151 68 l6 4 M152 107 l8 -3 M154 112 l8 1 M152 116 l6 5" stroke="${PINK}" stroke-width="1.8"/>
+        <path d="M63.8 56.3 Q53.5 56.8 42.0 46.2 Q52.1 46.6 62.1 43.0 Q52.6 39.1 52.3 27.1 Q59.3 30.7 66.4 30.4 Q59.5 22.7 60.6 7.1 Q68.2 15.9 75.7 20.8 Q72.9 10.9 82.0 3.1 Q85.1 11.7 88.3 16.2 Q90.0 6.1 102.9 -2.8 Q102.2 9.4 101.6 17.6 Q107.5 9.1 119.3 11.5 Q116.1 20.0 112.9 24.5 Q122.0 19.5 136.9 24.1 Q128.6 31.9 120.2 35.7 Q130.5 35.2 136.0 45.8 Q128.9 49.4 121.9 49.0 Q131.4 52.9 137.1 67.5 Q127.4 66.6 117.6 61.6 Q124.5 69.3 119.6 80.3 Q113.9 77.7 108.3 71.2 Q111.1 81.1 103.4 94.7 Q99.5 87.2 95.7 75.8 Q94.0 85.9 82.4 88.9 Q82.4 83.7 82.4 74.4 Q76.5 82.9 61.0 85.2 Q66.0 78.4 71.1 67.5 Q62.0 72.5 52.4 65.3 Q58.1 62.8 63.8 56.3 Z" fill="${VIOLET}" fill-opacity="0.6" stroke-width="2"/>
+        <path d="M80 30 C92 18 112 22 118 36 L130 44 C132 50 126 56 118 56 C112 64 98 66 88 58 C80 50 76 38 80 30 Z" fill="#0d0d0f" stroke="${PINK}" stroke-width="2"/>
+        <path d="M118 50 C114 52 110 52 106 50" fill="none" stroke="${PINK}" stroke-width="1.6"/>
+        <path d="M100 33 C104 30 110 31 112 34" fill="none" stroke="${PINK}" stroke-width="1.6"/>
+        <circle cx="106" cy="38" r="2.4" fill="${CYAN}" stroke="none"/>
+        <rect x="46" y="330" width="104" height="5" rx="2" fill="${CYAN}" stroke="none" opacity="0.7"/>
+      </g>
     </g>
   </g>
 </svg>
