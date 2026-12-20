@@ -1,6 +1,6 @@
 # Ember Org (Rosso)
 
-A backdrop theme for the Claude Code desktop app: a racing-red organisation chart on carbon fibre. Glowing node cards sit on the right, three branches unfold and fold like dropdowns, light pulses run along the links, heat haze rises from the top node, speed streaks cross the background, an original "DP" crest glows faintly behind everything (two red chevrons and a broken silver third for three brothers, a fleur-de-lis for French roots, a protea for South Africa and a 1688 ribbon), and a rev-counter waveform runs into the red along the foot. Messages and tool rows get matching red-on-carbon styling. Dark windows only. Motion stops when your system asks for reduced motion.
+A backdrop theme for the Claude Code desktop app: a racing-red organisation chart on carbon fibre. Glowing node cards sit on the right, three branches unfold and fold like dropdowns, light pulses run along the links, heat haze rises from the top node, speed streaks cross the background, an original "DP" crest glows faintly behind everything (two red chevrons and a broken silver third for three brothers, a fleur-de-lis for French roots, a protea for South Africa and a "CAPE 1688" ribbon), and a rev-counter waveform runs into the red along the foot. Messages and tool rows get matching red-on-carbon styling. Dark windows only. Motion stops when your system asks for reduced motion.
 
 ## Install
 

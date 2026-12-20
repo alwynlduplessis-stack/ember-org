@@ -282,10 +282,10 @@ export const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 
     <path d="M60 468 H340 L326 488 L340 508 H60 L74 488 Z" fill="#160707" stroke="${CYAN}" stroke-width="2" opacity="0.85"/>
     <path d="M60 468 L74 488 L60 508 M340 468 L326 488 L340 508" fill="none" stroke="${VIOLET}" stroke-width="1.5" opacity="0.7"/>
     <g fill="none" stroke="${PINK}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-      <path d="M170 482 L174 477 V499 M196 479 C190 476 185 481 185 490 C185 496 188 499 191 499 C195 499 197 496 197 492 C197 488 194 485 191 485 C188 485 185 487 185 490"/>
-      <circle cx="209" cy="482" r="4.6"/><circle cx="209" cy="493.5" r="5.6"/><circle cx="227" cy="482" r="4.6"/><circle cx="227" cy="493.5" r="5.6"/>
+      <path d="M134 479 C125 474 122 482 122 488 C122 495 126 501 134 497 M138 499 L144 477 L150 499 M140.5 491 H147.5 M155 499 V477 H161 C167 477 167 488 161 488 H155 M181 477 H171 V499 H181 M171 488 H178 M215 482 L219 477 V499 M240 479 C234 476 229 481 229 490 C229 496 232 499 235 499 C239 499 241 496 241 492 C241 488 238 485 235 485 C232 485 229 487 229 490"/>
+      <circle cx="252" cy="482" r="4.6"/><circle cx="252" cy="493.5" r="5.6"/><circle cx="269" cy="482" r="4.6"/><circle cx="269" cy="493.5" r="5.6"/>
     </g>
-    <path d="M132 488 L138 482 L144 488 L138 494 Z M256 488 L262 482 L268 488 L262 494 Z" fill="${CYAN}" opacity="0.8"/>
+    <path d="M90 488 L96 482 L102 488 L96 494 Z M194 488 L200 483 L206 488 L200 493 Z M298 488 L304 482 L310 488 L304 494 Z" fill="${CYAN}" opacity="0.8"/>
     <g fill="none" stroke="${CYAN}" stroke-linecap="round" opacity="0.45">
       <path d="M30 120 C-20 130 -60 160 -90 200" stroke-width="5"/>
       <path d="M30 160 C-10 170 -40 195 -65 230" stroke-width="3.5"/>
